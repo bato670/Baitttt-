@@ -875,6 +875,13 @@ html.dr-lock,html.dr-lock body{overflow:hidden}
 #dr-intro:not(.drpg) .dr-pil button b,#dr-intro:not(.drpg) .dr-pil button span{color:#1f2e55}
 #dr-intro:not(.drpg) .dr-pil button small{color:#6b7686}
 #dr-intro:not(.drpg) .dr-fc b{color:#1f2e55}
+
+.dre-r{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:8px;align-items:end;padding:10px;border:1px solid #e4ddd0;border-radius:12px;margin-bottom:8px;background:#fff}
+.dre-r label{display:block;font-size:12.5px;color:#55627f}.dre-r input,.dre-r select{display:block;width:100%;margin-top:3px;padding:8px 10px;border:1px solid #cfc7b8;border-radius:9px;font:inherit}
+.dre-del{justify-self:start}
+
+.dr-fab{position:fixed;bottom:18px;inset-inline-start:16px;z-index:30;display:flex;align-items:center;gap:8px;padding:11px 16px;border-radius:999px;border:1px solid #af9862;background:#fff;color:#1f2e55;font:700 14px Tajawal,inherit;box-shadow:0 10px 26px rgba(31,46,85,.28);cursor:pointer}
+.dr-fab svg{width:20px;height:20px;fill:none;stroke:#1f2e55;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
 </style>
 
 </head>
@@ -2588,13 +2595,13 @@ const DR_PHOTO='data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAUEBAQEA
 const DRD={photo:'',name:'د. عبدالسلام بن عبدالله الوهيبي',short:'د. عبدالسلام الوهيبي',role:'رئيس بيت الخبرات القانونية',role2:'مستشار قانوني في وكالة الجامعة للشؤون الأكاديمية',
  about:'عضو هيئة التدريس بكلية الشريعة والقانون بجامعة الإمام عبدالرحمن بن فيصل، وخبير في المجال الشرعي والقضائي والقانوني. باشر التدريس الأكاديمي في الأنظمة القضائية والمعاملات والعقود المدنية، وقدّم دورات تدريبية في الصياغة القانونية والتحكيم والتأهيل الزكوي والضريبي.',
  intro:'عضو هيئة التدريس بكلية الشريعة والقانون بجامعة الإمام عبدالرحمن بن فيصل. خبير في المجال الشرعي والقضائي والقانوني، باشر أعمال التدريس الأكاديمي في الأنظمة القضائية والمعاملات والعقود المدنية، وقدّم دورات تدريبية في الصياغة القانونية والتحكيم والتأهيل الزكوي والضريبي.',
- hl:[{a:'الدكتوراه في الفقه',b:'جامعة أم القرى'},{a:'ماجستير الفقه المقارن',b:'المعهد العالي للقضاء'},{a:'منحة البنك المركزي السعودي',b:'دعم أبحاث المالية الإسلامية'},{a:'+50 قضية',b:'استشارات وترافع قضائي'}],
- stats:[{v:'50+',l:'قضية استشارة وترافع'},{v:'3',l:'مؤهلات علمية'},{v:'4',l:'عضويات واعتمادات'},{v:'4',l:'شهادات احترافية'},{v:'10',l:'مشاريع ومنجزات'}],
- quals:[{d:'بكالوريوس في الفقه',o:'جامعة الإمام محمد بن سعود الإسلامية',g:'ممتاز مرتفع',x:''},{d:'ماجستير في الفقه المقارن',o:'المعهد العالي للقضاء',g:'ممتاز مرتفع',x:''},{d:'دكتوراه في الفقه',o:'جامعة أم القرى',g:'ممتاز مرتفع',x:'موضوع الرسالة: زكاة الشركات التجارية'}],
+ hl:[{a:'دكتوراه في زكاة الشركات التجارية',b:'جامعة أم القرى'},{a:'ماجستير الفقه المقارن',b:'المعهد العالي للقضاء'},{a:'منحة البنك المركزي السعودي',b:'دعم أبحاث المالية الإسلامية'},{a:'+50 قضية',b:'استشارات وترافع قضائي'}],
+ stats:[{v:'50+',l:'قضية استشارة وترافع'},{v:'3',l:'مؤهلات علمية'},{v:'7',l:'عضويات ومناصب واعتمادات'},{v:'4',l:'شهادات احترافية'},{v:'10',l:'مشاريع ومنجزات'}],
+ quals:[{d:'بكالوريوس في الفقه',o:'جامعة الإمام محمد بن سعود الإسلامية',g:'ممتاز مرتفع',x:''},{d:'ماجستير في الفقه المقارن',o:'المعهد العالي للقضاء',g:'ممتاز مرتفع',x:''},{d:'دكتوراه في زكاة الشركات التجارية',o:'جامعة أم القرى',g:'ممتاز مرتفع',x:''}],
  exps:[{t:'عضو هيئة التدريس بكلية الشريعة والقانون بجامعة الإمام عبدالرحمن بن فيصل',g:'حاليًا'},{t:'رئيس بيت الخبرات القانونية بجامعة الإمام عبدالرحمن بن فيصل',g:'حاليًا'},{t:'مستشار قانوني في وكالة الجامعة للشؤون الأكاديمية',g:'حاليًا'},{t:'مستشار قانوني متعاون مع عدد من شركات المحاماة والاستشارات القانونية',g:'سابقًا'}],
- mems:[{k:'SBA',n:'عضوية الهيئة السعودية للمحامين (سابقًا)',o:'الهيئة السعودية للمحامين',ty:'عضوية'},{k:'CIArb',n:'عضوية المجمع الملكي البريطاني للمحكمين',o:'المجمع الملكي البريطاني للمحكمين',ty:'عضوية'},{k:'SSMJ',n:'تكليف بتمثيل الجمعية العلمية السعودية للدراسات الطبية الفقهية',o:'الجمعية العلمية السعودية للدراسات الطبية الفقهية',ty:'تمثيل'},{k:'SALA',n:'الاعتماد المهني السعودي للقانونيين',o:'الهيئة السعودية للمحامين',ty:'اعتماد'},{k:'LPA',n:'شهادة Legal Project Associate',o:'المعهد الدولي لإدارة المشاريع القانونية (IILPM)',ty:'شهادة'},{k:'SCCA',n:'شهادة التحكيم التجاري',o:'المركز السعودي للتحكيم التجاري',ty:'شهادة'},{k:'SAIA',n:'شهادة الحوكمة والالتزام وإدارة المخاطر',o:'الهيئة السعودية للمراجعين الداخليين',ty:'شهادة'},{k:'SAIA',n:'شهادة التخطيط الاستراتيجي',o:'الهيئة السعودية للمراجعين الداخليين',ty:'شهادة'}],
+ mems:[{k:'SBA',n:'عضوية الهيئة السعودية للمحامين (سابقًا)',o:'الهيئة السعودية للمحامين',ty:'عضوية'},{k:'CIArb',n:'عضوية المجمع الملكي البريطاني للمحكمين',o:'المجمع الملكي البريطاني للمحكمين',ty:'عضوية'},{k:'SSMJ',n:'عضو مجلس إدارة الجمعية العلمية للدراسات الطبية الفقهية',o:'الجمعية العلمية السعودية للدراسات الطبية الفقهية',ty:'عضوية'},{k:'SSMJ',n:'أمين المال - الجمعية العلمية السعودية للدراسات الطبية الفقهية',o:'الجمعية العلمية السعودية للدراسات الطبية الفقهية',ty:'عضوية'},{k:'SSZ',n:'عضو مجلس إدارة الجمعية العلمية السعودية للزكاة',o:'الجمعية العلمية السعودية للزكاة',ty:'عضوية'},{k:'SALA',n:'الاعتماد المهني السعودي للقانونيين',o:'الهيئة السعودية للمحامين',ty:'اعتماد'},{k:'LPA',n:'شهادة Legal Project Associate',o:'المعهد الدولي لإدارة المشاريع القانونية (IILPM)',ty:'شهادة'},{k:'SCCA',n:'شهادة التحكيم التجاري',o:'المركز السعودي للتحكيم التجاري',ty:'شهادة'},{k:'SAIA',n:'شهادة الحوكمة والالتزام وإدارة المخاطر',o:'الهيئة السعودية للمراجعين الداخليين',ty:'شهادة'},{k:'SAIA',n:'شهادة التخطيط الاستراتيجي',o:'الهيئة السعودية للمراجعين الداخليين',ty:'شهادة'}],
  projs:['إدارة بيت الخبرات القانونية بجامعة الإمام عبدالرحمن بن فيصل.','حاز منحة البنك المركزي السعودي (SAMA) في برنامج دعم الأبحاث في المالية الإسلامية.','إعداد أبحاث بالتعاون مع البنك المركزي السعودي وهيئة الزكاة والضريبة والجمارك وجامعة الإمام عبدالرحمن بن فيصل.','تأليف مرجع دراسي قانوني في الزكاة والضرائب بالتعاون مع مركز النشر العلمي بجامعة الإمام عبدالرحمن بن فيصل.','رئاسة وعضوية عدد من الوحدات واللجان على مستوى كلية الشريعة والقانون وعلى مستوى الجامعة.','عضوية عدد من اللجان الاستشارية والتنفيذية على مستوى الكلية والجامعة.','عضوية عدد من مجالس إدارات الجمعيات العلمية في الجامعات السعودية.','تقديم عدد من الدورات والبرامج التأهيلية القانونية في الجامعات السعودية، ودورات تدريبية في الصياغة القانونية والتحكيم والتأهيل الزكوي والضريبي.','تقديم الاستشارات القانونية والترافع القضائي لأكثر من 50 قضية في القضاء التجاري والإداري والعمالي والعام والأحوال الشخصية ومحاكم التنفيذ ولجان الفصل في المنازعات الزكوية والضريبية والتأمينية.','تدريس مقررات: فقه القضاء، المعاملات، العقود المدنية، الزكاة والضرائب، مهارات الاستدلال، الأنظمة القضائية.'],
- contact:{wa:'966530662092',email:'asaiw2020@gmail.com',li:''},
+ contact:{wa:'966560072455',email:'law11iau@gmail.com',li:''},
  books:[{t:'زكاة الشركات والضرائب',a:'د. عبدالسلام بن عبدالله الوهيبي — جامعة الإمام عبدالرحمن بن فيصل',p:'',s:'مكتبة جرير',u:'https://www.jarir.com/arabic-books-666807.html',c:DR_COVER1},{t:'معجم مصطلحات زكاة الشركات',a:'د. عبدالسلام بن عبدالله الوهيبي',p:'',s:'مكتبة المتنبي',u:'https://www.almotanabibookshop.com/book.html?id=11345',c:'https://www.almotanabibookshop.com/cp/media/books/087C962D-0954-45ED-B9CC-767356925C5A.jpg'}]};
 let DRP=JSON.parse(JSON.stringify(DRD));
 const DR={t:null,left:DR_SECS,tab:'cv',started:false,spl:null,sv:0,mf:'all'};
@@ -2651,7 +2658,7 @@ function drProdHtml(){const B=(DRP.books||[]).filter(b=>b&&b.t);
 function drHeroHtml(){const d=DRP;return `<div class="dr-hero"><div class="pic"><div><img src="${XA(drPhotoSrc())}" alt="${XA(d.name)}"></div></div><div><h2>${X(d.name)}</h2><div class="r">${X(d.role)}</div><div class="r2">${X(d.role2)}</div><p>${X(d.intro)}</p></div></div>`}
 function drPageHtml(){
  const T=[['cv','user','السيرة الذاتية'],['svc','briefcase','طلب خدمة'],['prod','book','طلب منتجات']];
- return `${drHeroHtml()}<div class="dr-tabs" role="tablist">${T.map(x=>`<button role="tab" data-drtab="${x[0]}" aria-selected="${DR.tab==x[0]}">${di(x[1])}<span>${x[2]}</span></button>`).join('')}</div><div id="dr-body">${DR.tab=='svc'?drSvcHtml():DR.tab=='prod'?drProdHtml():drCvHtml()}</div>`}
+ return `<button type="button" class="dr-fab" data-dr="back" aria-label="الرجوع للواجهة الرئيسية"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg><span>الواجهة الرئيسية</span></button>${drHeroHtml()}<div class="dr-tabs" role="tablist">${T.map(x=>`<button role="tab" data-drtab="${x[0]}" aria-selected="${DR.tab==x[0]}">${di(x[1])}<span>${x[2]}</span></button>`).join('')}</div><div id="dr-body">${DR.tab=='svc'?drSvcHtml():DR.tab=='prod'?drProdHtml():drCvHtml()}</div>`}
 function drFx(){const root=document.getElementById('dr-intro');if(!root)return;
  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{root,threshold:.1});
  root.querySelectorAll('.dr-rv').forEach(x=>io.observe(x));
@@ -2709,27 +2716,32 @@ function drAdminPaint(){const el=document.getElementById('dre');if(!el||!DRE)ret
  <div class="row">${drF('dre-name','الاسم الكامل',d.name)}${drF('dre-short','الاسم المختصر (للأزرار)',d.short)}</div><div class="row">${drF('dre-role','المسمى الوظيفي',d.role)}${drF('dre-role2','مسمى ثانٍ',d.role2)}</div>
  ${drT('dre-about','نبذة الواجهة الرئيسية',d.about,3)}${drT('dre-intro','تعريف صفحة السيرة',d.intro,3)}</div>
  <div class="card top" style="margin-top:12px"><h3>محتوى السيرة</h3><p class="src">كل سطر عنصر، والفاصل | بين الحقول.</p>
- ${drT('dre-hl','الشارات في الواجهة الرئيسية (4 أسطر)',drLines(d.hl,x=>x.a+' | '+x.b),4,'العنوان | التفصيل')}
- ${drT('dre-stats','شريط الأرقام المتحرك',drLines(d.stats,x=>x.v+' | '+x.l),5,'القيمة | العنوان — مثال: 50+ | قضية استشارة وترافع')}
- ${drT('dre-quals','المؤهلات العلمية (من الأقدم إلى الأحدث)',drLines(d.quals,x=>[x.d,x.o,x.g,x.x].join(' | ')),4,'الدرجة | الجهة | التقدير | ملاحظة')}
- ${drT('dre-exps','الخبرات العملية',drLines(d.exps,x=>x.t+' | '+x.g),5,'النص | الوسم (حاليًا أو سابقًا)')}
- ${drT('dre-mems','العضويات والاعتمادات والشهادات',drLines(d.mems,x=>[x.k,x.n,x.o,x.ty].join(' | ')),9,'الرمز | العنوان | الجهة | النوع (عضوية، تمثيل، اعتماد، شهادة)')}
- ${drT('dre-projs','المشاريع والأعمال والمنجزات (سطر لكل مشروع)',(d.projs||[]).join('\n'),10)}</div>
+</div>${drSecsHtml(d)}
  <div class="card top" style="margin-top:12px"><h3>التواصل</h3><div class="row">${drF('dre-wa','رقم واتساب (بصيغة دولية بدون +)',c.wa,'dir="ltr"')}${drF('dre-em','البريد الإلكتروني',c.email,'dir="ltr"')}</div>${drF('dre-li','رابط لينكد إن (https://…) — يظهر الزر عند إدخاله',c.li,'dir="ltr" placeholder="https://www.linkedin.com/in/…"')}</div>
  <div class="card top" style="margin-top:12px"><h3>الكتب والمنتجات</h3><div id="dre-b">${drBooksRows()}</div><p><button type="button" class="btn s" id="dre-add">+ إضافة كتاب</button></p></div>
  <p style="margin-top:14px"><button type="button" class="btn p" id="dre-save">حفظ في قاعدة البيانات</button> <button type="button" class="btn s" id="dre-reset">استعادة كل الإعدادات الافتراضية</button></p>`}
 function drAdminSync(){const g=i=>(document.getElementById(i)||{}).value||'';if(!document.getElementById('dre-name'))return;const d=DRE;
  d.name=g('dre-name').trim();d.short=g('dre-short').trim();d.role=g('dre-role').trim();d.role2=g('dre-role2').trim();d.about=g('dre-about').trim();d.intro=g('dre-intro').trim();
- d.hl=drParse(g('dre-hl'),2).map(a=>({a:a[0],b:a[1]}));d.stats=drParse(g('dre-stats'),2).map(a=>({v:a[0],l:a[1]}));
- d.quals=drParse(g('dre-quals'),4).map(a=>({d:a[0],o:a[1],g:a[2],x:a[3]}));d.exps=drParse(g('dre-exps'),2).map(a=>({t:a[0],g:a[1]}));
- d.mems=drParse(g('dre-mems'),4).map(a=>({k:a[0],n:a[1],o:a[2],ty:a[3]||'عضوية'}));d.projs=String(g('dre-projs')).split('\n').map(x=>x.trim()).filter(Boolean);
+ DRS.forEach(([k])=>{const r=drReadRows(k);if(document.getElementById('dre-s-'+k))d[k]=k=='projs'?r.map(x=>x.t).filter(Boolean):r.filter(x=>Object.values(x).some(v=>v&&v!='حاليًا'&&v!='عضوية'))});
  d.contact={wa:g('dre-wa').trim(),email:g('dre-em').trim(),li:g('dre-li').trim()};
  document.querySelectorAll('#dre-b [data-bi]').forEach(c=>{const b=d.books[+c.dataset.bi];c.querySelectorAll('[data-bf]').forEach(i=>b[i.dataset.bf]=i.value.trim())})}
+
+const DRS=[['hl','الشارات في الواجهة الرئيسية','badge',[['a','العنوان'],['b','التفصيل']],{a:'',b:''}],
+['stats','شريط الأرقام المتحرك','stat',[['v','الرقم (مثال: 50+)'],['l','العنوان']],{v:'',l:''}],
+['quals','المؤهلات العلمية (من الأقدم إلى الأحدث)','qual',[['d','الدرجة'],['o','الجهة'],['g','التقدير'],['x','ملاحظة (اختياري)']],{d:'',o:'',g:'',x:''}],
+['exps','الخبرات العملية','exp',[['t','النص'],['g','الوسم','sel:حاليًا,سابقًا']],{t:'',g:'حاليًا'}],
+['mems','العضويات والاعتمادات والشهادات','mem',[['k','الرمز (مثال: SBA)'],['n','العنوان'],['o','الجهة'],['ty','النوع','sel:عضوية,تمثيل,اعتماد,شهادة']],{k:'',n:'',o:'',ty:'عضوية'}],
+['projs','المشاريع والأعمال والمنجزات','proj',[['t','المشروع / المنجز']],{t:''}]];
+const drRowsHtml=(k,arr,fs)=>arr.map((it,i)=>`<div class="dre-r" data-rk="${k}" data-ri="${i}">${fs.map(f=>f[2]&&f[2].startsWith('sel:')?`<label>${X(f[1])}<select data-rf="${f[0]}">${f[2].slice(4).split(',').map(o=>`<option${o==(it[f[0]]||'')?' selected':''}>${X(o)}</option>`).join('')}</select></label>`:`<label>${X(f[1])}<input data-rf="${f[0]}" value="${XA(it[f[0]]||'')}"></label>`).join('')}<button type="button" class="btn s dre-del" data-rdel="${k}:${i}" aria-label="حذف">حذف</button></div>`).join('');
+const drSecsHtml=d=>DRS.map(([k,t,,fs])=>{const arr=k=='projs'?(d.projs||[]).map(x=>({t:x})):(d[k]||[]);return `<div class="card top" style="margin-top:12px"><h3>${X(t)}</h3><div id="dre-s-${k}">${drRowsHtml(k,arr,fs)}</div><p><button type="button" class="btn s" data-radd="${k}">+ إضافة</button></p></div>`}).join('');
+const drReadRows=k=>[...document.querySelectorAll(`#dre [data-rk="${k}"]`)].map(r=>{const o={};r.querySelectorAll('[data-rf]').forEach(i=>o[i.dataset.rf]=i.value.trim());return o});
 async function drAdminLoad(){DRE=drMerge(null);try{const r=await get('site_content?key=eq.dr_profile&select=data');if(r[0]&&r[0].data)DRE=drMerge(r[0].data)}catch(e){t('تعذّر تحميل بيانات صفحة الدكتور')}drAdminPaint()}
 function adminDr(){setTimeout(drAdminLoad,0);return `<div id="dre" class="dr-adm"><p class="src">جارٍ التحميل…</p></div><p class="src" style="margin-top:10px">تُحفظ في جدول site_content (المفتاح dr_profile) وتظهر في الواجهة الافتتاحية عند فتح الموقع.</p>`}
 document.addEventListener('click',async e=>{const a=e.target.closest&&e.target.closest('#dre button');if(!a||!DRE)return;
  if(a.id=='dre-x'){drAdminSync();DRE.photo='';drAdminPaint()}
  else if(a.id=='dre-reset'){if(confirm('استعادة كل الإعدادات الافتراضية؟ (لن تُحفظ إلا بعد الضغط على حفظ)')){DRE=drMerge(null);drAdminPaint()}}
+ else if(a.dataset.radd){drAdminSync();const k=a.dataset.radd,def=DRS.find(x=>x[0]==k)[4];(DRE[k]=DRE[k]||[]).push(k=='projs'?'':{...def});if(k=='projs')DRE.projs=DRE.projs.map(x=>x||' ');drAdminPaint()}
+ else if(a.dataset.rdel){drAdminSync();const [k,i]=a.dataset.rdel.split(':');DRE[k].splice(+i,1);drAdminPaint()}
  else if(a.id=='dre-add'){drAdminSync();DRE.books.push({t:'',a:'',p:'',s:'',u:'',c:''});drAdminPaint()}
  else if(a.dataset.bdel!=null){drAdminSync();DRE.books.splice(+a.dataset.bdel,1);drAdminPaint()}
  else if(a.id=='dre-save'){drAdminSync();const bad=DRE.books.find(b=>b.u&&!drSafeUrl(b.u)||b.c&&!drSafeUrl(b.c)&&!/^data:image\//.test(b.c))||(DRE.contact.li&&!drSafeUrl(DRE.contact.li));if(bad){t('الروابط يجب أن تبدأ بـ https://');return}
@@ -2737,6 +2749,9 @@ document.addEventListener('click',async e=>{const a=e.target.closest&&e.target.c
   try{const r=await fetch(SUPA.url+"/rest/v1/site_content?on_conflict=key",{method:"POST",headers:{...hd(),Prefer:"resolution=merge-duplicates,return=minimal"},body:JSON.stringify({key:"dr_profile",data:DRE})});if(!r.ok)throw await dbErr(r);DRP=drMerge(DRE);t('تم حفظ صفحة الدكتور في قاعدة البيانات');drAdminPaint()}catch(er){t('تعذّر الحفظ: '+er)}}});
 document.addEventListener('change',async e=>{if(e.target.id!='dre-f'||!DRE)return;const f=e.target.files[0];if(!f)return;try{drAdminSync();DRE.photo=await drImgData(f);drAdminPaint()}catch(er){t(String(er))}});
 {const A=DASH.admin.p;if(!A.some(x=>x[0]=='صفحة الدكتور')){const i=A.findIndex(x=>x[0]=='الإعلانات');A.splice(i<0?A.length:i+1,0,['صفحة الدكتور',adminDr])}}
+{const nb=document.getElementById('nb');if(nb&&!ADMIN_ONLY&&!document.getElementById('bk-intro-back')){const b=document.createElement('button');b.className='ic2';b.id='bk-intro-back';b.type='button';b.title='الرجوع للواجهة الرئيسية';b.setAttribute('aria-label','الرجوع للواجهة الرئيسية');
+ b.innerHTML='<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+ b.onclick=()=>{try{sessionStorage.removeItem('bk_intro')}catch(e){}location.href=location.pathname+location.search.replace(/[?&]nointro/g,'')};nb.insertAdjacentElement('afterend',b)}}
 drInit();
 
 recoveryFromHash();if(ADMIN_ONLY)go('portal');
